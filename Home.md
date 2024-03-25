@@ -10,7 +10,7 @@ Download executable and lang files folder. Unlock the executable with Windows ex
 OpenSSL is needed to get update function.
 
 ### NOTICE
-**Merge TS** software can be used fee of charge.<br>
+**Merge TS** software can be used free of charge.<br>
 Use the program at your own risks. 
 OpenSSL license http://www.openssl.org .<br>
 Sources (Windows and Linux) are available on [GitHub](https://github.com/bb84000/mailsinbox)
