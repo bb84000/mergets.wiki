@@ -1,6 +1,17 @@
 [Vers page d'accueil en Français](https://github.com/bb84000/mergets/wiki/Accueil)
 
-**MergeTS** is a program to join fragmented files created by some DVB adapters to reconstruct a one file recording. 
+**MergeTS** is a program to join fragmented files created by some DVB adapters to reconstruct a one file recording.
 
-![Mails In Box](https://github.com/bb84000/mergets/blob/main/images/mergedts_fr.jpg)
+![Merge TS](https://github.com/bb84000/mergets/blob/main/images/mergedts_fr.jpg)
+
+### INSTALLATION
+Download executable and lang files folder. Unlock the executable with Windows explorer.
+
+OpenSSL is needed to get update function.
+
+### NOTICE
+**Merge TS** software can be used fee of charge.<br>
+Use the program at your own risks. 
+OpenSSL license http://www.openssl.org .<br>
+Sources (Windows and Linux) are available on [GitHub](https://github.com/bb84000/mailsinbox)
 
