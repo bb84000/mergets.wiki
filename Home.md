@@ -5,9 +5,9 @@
 ![Merge TS](https://github.com/bb84000/mergets/blob/main/images/mergedts_en.jpg)
 
 ### INSTALLATION
-Download executable and lang files folder. Unlock the executable with Windows explorer.
+[Download archive](https://github.com/bb84000/mailsinbox/raw/master/mailsinbox.zip), extract and run InstallMailInBox.exe, then follow instructions of the setup program.
 
-OpenSSL is needed to get update function.
+
 
 ### NOTICE
 **Merge TS** software can be used free of charge.<br>
