@@ -5,12 +5,12 @@
 ![Merge TS](https://github.com/bb84000/mergets/blob/main/images/mergedts_fr.jpg)
 
 ### INSTALLATION
-Download executable and lang files folder. Unlock the executable with Windows explorer.
+Télécharger l'exécutable et le dossier des fichiers lang. Débloquer l'exécutable avec Windows explorer.
 
-OpenSSL is needed to get update function.
+OpenSSL est nécessaire pour la fonction de mise à jour.
 
-### NOTICE
-**Merge TS** software can be used fee of charge.<br>
+### NOTE
+Le logiciel **Merge TS** est libre et gratuit.<br>
 Use the program at your own risks. 
 OpenSSL license http://www.openssl.org .<br>
 Sources (Windows and Linux) are available on [GitHub](https://github.com/bb84000/mailsinbox)
