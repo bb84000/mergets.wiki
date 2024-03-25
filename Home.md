@@ -2,5 +2,5 @@
 
 **MergeTS** is a program to join fragmented files created by some DVB adapters to reconstruct a one file recording. 
 
-![Mails In Box](https://github.com/bb84000/mailsinbox/raw/master/help/images/mailsinboxe.jpg)
+![Mails In Box](https://github.com/bb84000/mergets/blob/main/images/mergedts_fr.jpg)
 
