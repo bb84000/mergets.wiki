@@ -11,6 +11,6 @@ OpenSSL est nécessaire pour la fonction de mise à jour.
 
 ### NOTE
 Le logiciel **Merge TS** est libre et gratuit.<br>
-Use the program at your own risks. 
-OpenSSL license http://www.openssl.org .<br>
-Sources (Windows and Linux) are available on [GitHub](https://github.com/bb84000/mailsinbox)
+Utilisez le programme à vos risques et périls. 
+Licence OpenSSL à http://www.openssl.org .<br>
+Les sources (Windows et Linux) sont disponibles à [GitHub](https://github.com/bb84000/mergets)
