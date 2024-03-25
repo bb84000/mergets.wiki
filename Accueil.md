@@ -5,7 +5,10 @@
 ![Merge TS](https://github.com/bb84000/mergets/blob/main/images/mergedts_fr.jpg)
 
 ### INSTALLATION
-Télécharger l'exécutable et le dossier des fichiers lang. Débloquer l'exécutable avec Windows explorer.
+[Télécharger l'archive](https://github.com/bb84000/mergets/blob/main/mergets.zip). Débloquer l'archive avec Windows Explorer, Propriétés, puis extraire et exécuter Installmergets.exe, puis suivre les instructions du programme d'installation.
+
+### DESINSTALLATION
+Utiliser le système de gestion de programmes du panneau de configuration pour désinstaller le programme.
 
 OpenSSL est nécessaire pour la fonction de mise à jour.
 
