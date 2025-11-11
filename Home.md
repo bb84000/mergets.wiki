@@ -5,8 +5,8 @@
 ![Merge TS](https://github.com/bb84000/mergets/blob/main/images/mergedts_en.jpg)
 
 ### INSTALLATION
-Windows : [Download archive](https://github.com/bb84000/mergets/blob/main/mergets.zip?raw=true). Unlock the archive in Windows Explorer, Properties, then extract and run Installmergets.exe, then follow instructions of the setup program.<br>
-Linux : [Download archive](https://github.com/bb84000/mergets/raw/refs/heads/main/mergets.tar.gz) and unpack to any folder. 
+Windows : [Download Windows archive](https://github.com/bb84000/mergets/blob/main/mergets.zip?raw=true). Unlock the archive in Windows Explorer, Properties, then extract and run Installmergets.exe, then follow instructions of the setup program.<br>
+Linux : [Download Linux archive](https://github.com/bb84000/mergets/raw/refs/heads/main/mergets.tar.gz) and unpack to any folder. 
 
 ### UNINSTALL
 Use control panel's program management system to uninstall the program.
