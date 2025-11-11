@@ -5,7 +5,8 @@
 ![Merge TS](https://github.com/bb84000/mergets/blob/main/images/mergedts_fr.jpg)
 
 ### INSTALLATION
-[Télécharger l'archive](https://github.com/bb84000/mergets/blob/main/mergets.zip?raw=true). Débloquer l'archive avec Windows Explorer, Propriétés, puis extraire et exécuter Installmergets.exe, puis suivre les instructions du programme d'installation.
+Windows : [Télécharger l'archive](https://github.com/bb84000/mergets/blob/main/mergets.zip?raw=true). Débloquer l'archive avec Windows Explorer, Propriétés, puis extraire et exécuter Installmergets.exe, puis suivre les instructions du programme d'installation.
+Linux : Télécharger le fichier mergelinux et le dossier lang, copier dans un répertoire. 
 
 ### DESINSTALLATION
 Utiliser le système de gestion de programmes du panneau de configuration pour désinstaller le programme.
